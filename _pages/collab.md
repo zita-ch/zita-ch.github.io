@@ -9,7 +9,7 @@ author_profile: true
 
 ## For industry
 
-At the moment, I’m not seeking industry internships. That said, I always enjoy staying connected with industry and I’m happy to meet and keep in touch with people working there.
+At the moment, I’m not actively seeking industry internships. That said, I always enjoy staying connected with industry and I’m happy to meet and keep in touch with people working there.
 
 ## For academic collaboration
 
@@ -18,22 +18,26 @@ I’m currently not actively looking for new collaborators outside ETH Zurich, e
 
 ## For student projects
 
-I’m always happy to supervise students for semester projects and Master’s theses. This includes (1) ETH students and (2) exceptional students from elsewhere who can come to ETH for their project and handle any administrative requirements independently.
+**Not available for new students before August 2027.**
 
-**For external students:** If you are not enrolled at a European university, the only way to do a project potentially with me is through the [ETH Robotics Student Fellowship](https://robotx.ethz.ch/education/robotics-student-fellowship.html). Please apply through that program instead of emailing me directly.
+I supervise semester projects and Master’s theses for top ETH students, and for exceptional students from elsewhere who can come to ETH and handle the administration themselves. If you are not enrolled at a European university, the only chance is to apply through the [ETH Robotics Student Fellowship](https://robotx.ethz.ch/education/robotics-student-fellowship.html) instead of emailing me.
 
-There are two paths:
+**I only take on students with** strong motivation and interest (understand the literature before applying), strong engineering skills, sufficient time commitment, a research mindset, and clear communication. Research experience is a plus.
 
-**1) Student-proposed projects**  
-If you already have an idea, please email me a short description along with your CV and transcript. I’m glad to consider projects that are a good fit and genuinely exciting.
+I enjoy working with active creators, so I don’t hand out topics: you propose your own project, and get resources, guidance, and intellectual freedom.
 
-**2) Projects I propose**  
-I regularly post project ideas on SIROP. For these, I typically look for:
+**Apply by email** with:
 
-- **Strong motivation and interest.** Please read relevant papers and understand the background before applying—this signals real interest and helps us have productive, well-informed discussions.
-- **Strong engineering skills, sufficient time commitment, a research mindset, and clear communication.**
-- **Research experience is a plus**, but not required.
+1. Your transcript
+2. Semester project or Master’s thesis
+3. Your topic proposal: the problem, why it matters, and the method you believe in
 
-**Note:** For projects where I’m significantly involved and directing, I aim to ensure the work leads to meaningful results for the robotics community. Rather than searching for the “perfect” student, I prioritize a good-enough fit that can start ASAP. I enjoy working with active creators, rather than those who wait for assignments.
+**All must be 100% human-written. No AI.**
 
-Past student projects I have significantly supervised can be found [here](/student-projects/).
+**Ignored, and the sender blocked:**
+
+- Mass emails to the whole group asking “do you have an opening?”
+- AI-made marginal changes to my work, sent as a “follow-up”
+- Summer internship requests
+
+See [past student projects I have significantly supervised](/student-projects/).
