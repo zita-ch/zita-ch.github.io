@@ -39,7 +39,8 @@ sitemap: false
   (function () {
     var list = document.querySelector('.cite-list');
     var buttons = document.querySelectorAll('.cite-sort button');
-    // papers arrive in citation order; year order breaks ties by citations
+    /* papers arrive in citation order; year order breaks ties by citations
+       (block comment: the production build joins lines, so // would eat the code) */
     var byKey = {
       count: function (a, b) { return a.dataset.rank - b.dataset.rank; },
       year: function (a, b) { return (b.dataset.year - a.dataset.year) || (a.dataset.rank - b.dataset.rank); }
