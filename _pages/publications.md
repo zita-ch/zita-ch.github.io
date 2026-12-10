@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on my <a href="{{site.author.googlescholar}}">Google Scholar profile</a>.
+  <div class="wordwrap">You can also find my articles on my <a href="{{site.author.googlescholar}}">Google Scholar profile</a>. I also keep a <a href="{{ base_path }}/citations-debug/">corrected citation counter</a>.
 
   It's also easier to view them in time order on Google Scholar, as I sort my works here by whether I (co-)lead them.
   </div>
