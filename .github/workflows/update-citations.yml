@@ -1,0 +1,49 @@
+name: Update citations
+
+on:
+  schedule:
+    - cron: "17 3 * * *"  # daily, 03:17 UTC
+  workflow_dispatch:       # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-citations
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests beautifulsoup4
+
+      - name: Fetch and merge citation counts
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: python scripts/update_citations.py
+
+      - name: Commit if any number changed
+        run: |
+          # ignore the timestamp line so unchanged numbers don't create a commit every day
+          if git diff --quiet -I '"updated":' -- _data/citations.json; then
+            echo "No citation changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/citations.json
+          git commit -m "update citations"
+          git push
+          # pushes made with the workflow token may not start a Pages build on their own
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
