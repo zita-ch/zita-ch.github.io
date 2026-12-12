@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 19:25 UTC",
+  "updated": "2026-12-12 18:00 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
@@ -25,7 +25,7 @@
       "gs_count": 579,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 557,
+      "s2_count": 559,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
@@ -42,7 +42,7 @@
       "gs_count": 430,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567",
       "s2_id": "01a70cb1ada213abaf966f735082a991ebe20b63",
-      "s2_count": 400,
+      "s2_count": 401,
       "s2_url": "https://www.semanticscholar.org/paper/01a70cb1ada213abaf966f735082a991ebe20b63",
       "s2_title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
       "s2_match": "cached",
@@ -59,7 +59,7 @@
       "gs_count": 238,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16488716259276981446,9422685272229136929,16520364047522777780",
       "s2_id": "c59812a09d67800d7cb893bc25a328cb24b8aa16",
-      "s2_count": 203,
+      "s2_count": 204,
       "s2_url": "https://www.semanticscholar.org/paper/c59812a09d67800d7cb893bc25a328cb24b8aa16",
       "s2_title": "Agile But Safe: Learning Collision-Free High-Speed Legged Locomotion",
       "s2_match": "cached",
@@ -93,7 +93,7 @@
       "gs_count": 126,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16015319832210089690",
       "s2_id": "f473b4513a462dd246637f1aa7ea9996a95d2c7b",
-      "s2_count": 121,
+      "s2_count": 122,
       "s2_url": "https://www.semanticscholar.org/paper/f473b4513a462dd246637f1aa7ea9996a95d2c7b",
       "s2_title": "Attention-Based Map Encoding for Learning Generalized Legged Locomotion",
       "s2_match": "cached",
