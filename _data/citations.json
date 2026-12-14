@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13 17:30 UTC",
+  "updated": "2026-12-14 19:01 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
   },
   "stats": {
-    "citations": 1885,
+    "citations": 1887,
     "h_index": 12,
     "i10_index": 13,
     "papers": 17
@@ -25,7 +25,7 @@
       "gs_count": 583,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 559,
+      "s2_count": 562,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
@@ -42,7 +42,7 @@
       "gs_count": 432,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567",
       "s2_id": "01a70cb1ada213abaf966f735082a991ebe20b63",
-      "s2_count": 402,
+      "s2_count": 403,
       "s2_url": "https://www.semanticscholar.org/paper/01a70cb1ada213abaf966f735082a991ebe20b63",
       "s2_title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
       "s2_match": "cached",
@@ -93,7 +93,7 @@
       "gs_count": 126,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16015319832210089690",
       "s2_id": "f473b4513a462dd246637f1aa7ea9996a95d2c7b",
-      "s2_count": 123,
+      "s2_count": 124,
       "s2_url": "https://www.semanticscholar.org/paper/f473b4513a462dd246637f1aa7ea9996a95d2c7b",
       "s2_title": "Attention-Based Map Encoding for Learning Generalized Legged Locomotion",
       "s2_match": "cached",
@@ -161,11 +161,11 @@
       "gs_count": 33,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5453922479801655020",
       "s2_id": "ed6a9891d966bba3136f465431e9dfabaa31a20d",
-      "s2_count": 38,
+      "s2_count": 39,
       "s2_url": "https://www.semanticscholar.org/paper/ed6a9891d966bba3136f465431e9dfabaa31a20d",
       "s2_title": "Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking",
       "s2_match": "cached",
-      "count": 38,
+      "count": 39,
       "source": "s2",
       "url": "https://www.semanticscholar.org/paper/ed6a9891d966bba3136f465431e9dfabaa31a20d"
     },
@@ -280,13 +280,13 @@
       "gs_count": 2,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6534796447280870824",
       "s2_id": "22cee3f451c5de8a257149af5f436ab13665d3f3",
-      "s2_count": 2,
+      "s2_count": 3,
       "s2_url": "https://www.semanticscholar.org/paper/22cee3f451c5de8a257149af5f436ab13665d3f3",
       "s2_title": "Humanoid Mobility via Attention-based Contacts",
       "s2_match": "cached",
-      "count": 2,
-      "source": "gs",
-      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6534796447280870824"
+      "count": 3,
+      "source": "s2",
+      "url": "https://www.semanticscholar.org/paper/22cee3f451c5de8a257149af5f436ab13665d3f3"
     },
     {
       "gs_id": "BqipwSGYUEgC",
