@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 09:06 UTC",
+  "updated": "2026-12-20 09:16 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
@@ -42,7 +42,7 @@
       "gs_count": 441,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567",
       "s2_id": "01a70cb1ada213abaf966f735082a991ebe20b63",
-      "s2_count": 409,
+      "s2_count": 410,
       "s2_url": "https://www.semanticscholar.org/paper/01a70cb1ada213abaf966f735082a991ebe20b63",
       "s2_title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
       "s2_match": "cached",
@@ -76,7 +76,7 @@
       "gs_count": 163,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9293766414578731737",
       "s2_id": "29953443a020a1b117472f3a3d869b535c8c31c9",
-      "s2_count": 147,
+      "s2_count": 146,
       "s2_url": "https://www.semanticscholar.org/paper/29953443a020a1b117472f3a3d869b535c8c31c9",
       "s2_title": "WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts",
       "s2_match": "cached",
@@ -127,7 +127,7 @@
       "gs_count": 64,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12099608258598688097",
       "s2_id": "678bf41651013065b91de0171a1b905ad20bde94",
-      "s2_count": 59,
+      "s2_count": 60,
       "s2_url": "https://www.semanticscholar.org/paper/678bf41651013065b91de0171a1b905ad20bde94",
       "s2_title": "Resilient Legged Local Navigation: Learning to Traverse with Compromised Perception End-to-End",
       "s2_match": "cached",
