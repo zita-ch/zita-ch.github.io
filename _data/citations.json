@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-21 10:26 UTC",
+  "updated": "2026-12-22 10:04 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
   },
   "stats": {
-    "citations": 1935,
+    "citations": 1939,
     "h_index": 12,
     "i10_index": 13,
     "papers": 17
   },
   "google_scholar_stats": {
-    "citations": 1916,
+    "citations": 1920,
     "h_index": 12,
     "i10_index": 13
   },
@@ -22,14 +22,14 @@
       "authors": "T He, Z Luo, X He, W Xiao, C Zhang, W Zhang, K Kitani, C Liu, G Shi",
       "venue": "8th Annual Conference on Robot Learning, 2024",
       "year": 2024,
-      "gs_count": 601,
+      "gs_count": 603,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 577,
+      "s2_count": 582,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
-      "count": 601,
+      "count": 603,
       "source": "gs",
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822"
     },
@@ -39,14 +39,14 @@
       "authors": "T He, Z Luo, W Xiao, C Zhang, K Kitani, C Liu, G Shi",
       "venue": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems …, 2024",
       "year": 2024,
-      "gs_count": 447,
+      "gs_count": 449,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567",
       "s2_id": "01a70cb1ada213abaf966f735082a991ebe20b63",
-      "s2_count": 412,
+      "s2_count": 415,
       "s2_url": "https://www.semanticscholar.org/paper/01a70cb1ada213abaf966f735082a991ebe20b63",
       "s2_title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
       "s2_match": "cached",
-      "count": 447,
+      "count": 449,
       "source": "gs",
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567"
     },
