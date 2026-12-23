@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 10:04 UTC",
+  "updated": "2026-12-23 09:54 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
@@ -25,7 +25,7 @@
       "gs_count": 603,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 582,
+      "s2_count": 588,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
@@ -42,7 +42,7 @@
       "gs_count": 449,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567",
       "s2_id": "01a70cb1ada213abaf966f735082a991ebe20b63",
-      "s2_count": 415,
+      "s2_count": 417,
       "s2_url": "https://www.semanticscholar.org/paper/01a70cb1ada213abaf966f735082a991ebe20b63",
       "s2_title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
       "s2_match": "cached",
@@ -76,7 +76,7 @@
       "gs_count": 163,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9293766414578731737",
       "s2_id": "29953443a020a1b117472f3a3d869b535c8c31c9",
-      "s2_count": 146,
+      "s2_count": 148,
       "s2_url": "https://www.semanticscholar.org/paper/29953443a020a1b117472f3a3d869b535c8c31c9",
       "s2_title": "WoCoCo: Learning Whole-Body Humanoid Control with Sequential Contacts",
       "s2_match": "cached",
