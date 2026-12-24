@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-23 09:54 UTC",
+  "updated": "2026-12-24 10:13 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
   },
   "stats": {
-    "citations": 1939,
+    "citations": 1942,
     "h_index": 12,
     "i10_index": 13,
     "papers": 17
   },
   "google_scholar_stats": {
-    "citations": 1920,
+    "citations": 1921,
     "h_index": 12,
     "i10_index": 13
   },
@@ -22,14 +22,14 @@
       "authors": "T He, Z Luo, X He, W Xiao, C Zhang, W Zhang, K Kitani, C Liu, G Shi",
       "venue": "8th Annual Conference on Robot Learning, 2024",
       "year": 2024,
-      "gs_count": 603,
+      "gs_count": 604,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 588,
+      "s2_count": 589,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
-      "count": 603,
+      "count": 604,
       "source": "gs",
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822"
     },
@@ -178,11 +178,11 @@
       "gs_count": 26,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=87798722012736162,3184310338962602076",
       "s2_id": "72d2f8ffebec663243392ea26229b56c5900df79",
-      "s2_count": 37,
+      "s2_count": 38,
       "s2_url": "https://www.semanticscholar.org/paper/72d2f8ffebec663243392ea26229b56c5900df79",
       "s2_title": "Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding",
       "s2_match": "cached",
-      "count": 37,
+      "count": 38,
       "source": "s2",
       "url": "https://www.semanticscholar.org/paper/72d2f8ffebec663243392ea26229b56c5900df79"
     },
@@ -263,13 +263,13 @@
       "gs_count": 3,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4869207785843219195",
       "s2_id": "6bb50e3afbf049e889d84de0da84ca4d4e8dd3bc",
-      "s2_count": 3,
+      "s2_count": 4,
       "s2_url": "https://www.semanticscholar.org/paper/6bb50e3afbf049e889d84de0da84ca4d4e8dd3bc",
       "s2_title": "FLASH: Fast Learning via GPU-Accelerated Simulation for High-Fidelity Deformable Manipulation in Minutes",
       "s2_match": "cached",
-      "count": 3,
-      "source": "gs",
-      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4869207785843219195"
+      "count": 4,
+      "source": "s2",
+      "url": "https://www.semanticscholar.org/paper/6bb50e3afbf049e889d84de0da84ca4d4e8dd3bc"
     },
     {
       "gs_id": "RYcK_YlVTxYC",
