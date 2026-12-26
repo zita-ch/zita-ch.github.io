@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-25 10:22 UTC",
+  "updated": "2026-12-26 09:49 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
   },
   "stats": {
-    "citations": 1964,
+    "citations": 1968,
     "h_index": 12,
     "i10_index": 13,
     "papers": 17
   },
   "google_scholar_stats": {
-    "citations": 1943,
+    "citations": 1948,
     "h_index": 12,
     "i10_index": 13
   },
@@ -22,14 +22,14 @@
       "authors": "T He, Z Luo, X He, W Xiao, C Zhang, W Zhang, K Kitani, C Liu, G Shi",
       "venue": "8th Annual Conference on Robot Learning, 2024",
       "year": 2024,
-      "gs_count": 615,
+      "gs_count": 618,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 592,
+      "s2_count": 593,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
-      "count": 615,
+      "count": 618,
       "source": "gs",
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822"
     },
@@ -56,14 +56,14 @@
       "authors": "T He, C Zhang, W Xiao, G He, C Liu, G Shi",
       "venue": "Robotics: Science and Systems, 2024",
       "year": 2024,
-      "gs_count": 243,
+      "gs_count": 244,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16488716259276981446,9422685272229136929,16520364047522777780",
       "s2_id": "c59812a09d67800d7cb893bc25a328cb24b8aa16",
-      "s2_count": 207,
+      "s2_count": 208,
       "s2_url": "https://www.semanticscholar.org/paper/c59812a09d67800d7cb893bc25a328cb24b8aa16",
       "s2_title": "Agile But Safe: Learning Collision-Free High-Speed Legged Locomotion",
       "s2_match": "cached",
-      "count": 243,
+      "count": 244,
       "source": "gs",
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16488716259276981446,9422685272229136929,16520364047522777780"
     },
@@ -127,7 +127,7 @@
       "gs_count": 65,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12099608258598688097",
       "s2_id": "678bf41651013065b91de0171a1b905ad20bde94",
-      "s2_count": 60,
+      "s2_count": 61,
       "s2_url": "https://www.semanticscholar.org/paper/678bf41651013065b91de0171a1b905ad20bde94",
       "s2_title": "Resilient Legged Local Navigation: Learning to Traverse with Compromised Perception End-to-End",
       "s2_match": "cached",
@@ -260,7 +260,7 @@
       "authors": "S Luo, B Zhou, C Zhang, X Liu, Z Huang, G Yang, Z Han, X Hu, E Yang, ...",
       "venue": "https://arxiv.org/abs/2604.17513, 2026",
       "year": 2026,
-      "gs_count": 3,
+      "gs_count": 4,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4869207785843219195",
       "s2_id": "6bb50e3afbf049e889d84de0da84ca4d4e8dd3bc",
       "s2_count": 4,
@@ -268,8 +268,8 @@
       "s2_title": "FLASH: Fast Learning via GPU-Accelerated Simulation for High-Fidelity Deformable Manipulation in Minutes",
       "s2_match": "cached",
       "count": 4,
-      "source": "s2",
-      "url": "https://www.semanticscholar.org/paper/6bb50e3afbf049e889d84de0da84ca4d4e8dd3bc"
+      "source": "gs",
+      "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4869207785843219195"
     },
     {
       "gs_id": "RYcK_YlVTxYC",
