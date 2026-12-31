@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30 10:38 UTC",
+  "updated": "2026-12-31 10:43 UTC",
   "sources": {
     "google_scholar": "ok (via SerpApi)",
     "semantic_scholar": "ok"
   },
   "stats": {
-    "citations": 1985,
+    "citations": 1986,
     "h_index": 12,
     "i10_index": 13,
     "papers": 17
   },
   "google_scholar_stats": {
-    "citations": 1962,
+    "citations": 1963,
     "h_index": 12,
     "i10_index": 13
   },
@@ -25,7 +25,7 @@
       "gs_count": 625,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6104129611855990822",
       "s2_id": "82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
-      "s2_count": 600,
+      "s2_count": 602,
       "s2_url": "https://www.semanticscholar.org/paper/82106b1fabc5f94be3f4aa0e3e122bdea04f2294",
       "s2_title": "OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning",
       "s2_match": "cached",
@@ -39,14 +39,14 @@
       "authors": "T He, Z Luo, W Xiao, C Zhang, K Kitani, C Liu, G Shi",
       "venue": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems …, 2024",
       "year": 2024,
-      "gs_count": 457,
+      "gs_count": 458,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567",
       "s2_id": "01a70cb1ada213abaf966f735082a991ebe20b63",
-      "s2_count": 419,
+      "s2_count": 423,
       "s2_url": "https://www.semanticscholar.org/paper/01a70cb1ada213abaf966f735082a991ebe20b63",
       "s2_title": "Learning Human-to-Humanoid Real-Time Whole-Body Teleoperation",
       "s2_match": "cached",
-      "count": 457,
+      "count": 458,
       "source": "gs",
       "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16244446171199805057,16383061989086828567"
     },
@@ -59,7 +59,7 @@
       "gs_count": 246,
       "gs_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16488716259276981446,9422685272229136929,16520364047522777780",
       "s2_id": "c59812a09d67800d7cb893bc25a328cb24b8aa16",
-      "s2_count": 208,
+      "s2_count": 209,
       "s2_url": "https://www.semanticscholar.org/paper/c59812a09d67800d7cb893bc25a328cb24b8aa16",
       "s2_title": "Agile But Safe: Learning Collision-Free High-Speed Legged Locomotion",
       "s2_match": "cached",
